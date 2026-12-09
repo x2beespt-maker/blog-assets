@@ -1,0 +1,17 @@
+{
+  "request": "2026-12-update-news-cover-v2.json",
+  "record": "rec8bwc796wWcMZVn",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/update-news/00-x2bee-update-december-cover-v2.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/00-x2bee-update-december-cover-v2.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 49147,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/00-x2bee-update-december-cover-v2.jpg | 1200x750"
+    }
+  ]
+}
