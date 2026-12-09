@@ -4,25 +4,25 @@
   "items": [
     {
       "n": 0,
-      "path": "2026-12/detail-page/00.jpg",
+      "path": "2026-12/detail-page/00-product-detail-page-block-builder.jpg",
       "ok": true,
-      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00-product-detail-page-block-builder.jpg",
       "width": 1200,
       "height": 750,
       "bytes": 83521,
       "quality": 88,
-      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00.jpg | 1200x750"
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00-product-detail-page-block-builder.jpg | 1200x750"
     },
     {
       "n": 4,
-      "path": "2026-12/detail-page/04.jpg",
+      "path": "2026-12/detail-page/04-mobile-shopping-product-detail-page.jpg",
       "ok": true,
-      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04.jpg",
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04-mobile-shopping-product-detail-page.jpg",
       "width": 1200,
       "height": 675,
       "bytes": 116218,
       "quality": 88,
-      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04.jpg | 1200x675"
+      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04-mobile-shopping-product-detail-page.jpg | 1200x675"
     }
   ]
 }

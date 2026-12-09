@@ -3,7 +3,7 @@
 X2BEE 블로그 본문 이미지 저장소입니다. 본문 HTML에는 jsDelivr 주소로 들어갑니다.
 
 - 주소 형식: `https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/<경로>`
-- 경로 형식: `연-월/글 식별자/번호.jpg` (예: `2026-12/detail-page/01.jpg`). 영문 소문자·숫자·하이픈만 씁니다.
+- 경로 형식: `연-월/글 식별자/번호-영문 설명.jpg` (예: `2026-12/detail-page/04-mobile-shopping-product-detail-page.jpg`). 영문 설명은 그 이미지의 대체 텍스트를 줄여 2~8단어로 쓰고, 대표 키워드가 있으면 넣습니다. 영문 소문자·숫자·하이픈만 씁니다(한글 파일명은 주소에서 %EC… 형태로 바뀌어 길고 깨지기 쉬움).
 - 이미 올린 파일은 덮어쓰지 않고, 저장소 이름과 경로도 바꾸지 않습니다. 바꾸면 발행된 글의 이미지가 깨집니다.
 
 ## 올리는 방법
@@ -14,7 +14,7 @@ X2BEE 블로그 본문 이미지 저장소입니다. 본문 HTML에는 jsDelivr 
 {
   "record": "recndvd1haenf1D0Z",
   "items": [
-    {"n": 0, "url": "https://이미지 주소", "path": "2026-12/detail-page/00.jpg"}
+    {"n": 0, "url": "https://이미지 주소", "path": "2026-12/detail-page/01-mobile-product-detail-page.jpg"}
   ]
 }
 ```

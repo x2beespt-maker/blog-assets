@@ -4,7 +4,7 @@
 {
   "record": "recXXXXXXXXXXXXXX",          # 선택: 에어테이블 레코드 ID
   "items": [
-    {"n": 0, "url": "https://...", "path": "2026-12/detail-page/00.jpg", "alt": "선택"}
+    {"n": 0, "url": "https://...", "path": "2026-12/detail-page/01-mobile-product-detail-page.jpg", "alt": "선택"}
   ]
 }
 
@@ -25,7 +25,8 @@ MAX_W = 1200
 MAX_BYTES = 300 * 1024
 REPO = os.environ.get("GITHUB_REPOSITORY", "x2beespt-maker/blog-assets")
 CDN = f"https://cdn.jsdelivr.net/gh/{REPO}@main/"
-PATH_RE = re.compile(r"^[0-9]{4}-[0-9]{2}/[a-z0-9-]+/[0-9]{2}\.jpg$")
+# 번호 뒤에 대체 텍스트를 줄인 영문 설명 2~8단어를 하이픈으로 붙인다(예: 01-mobile-product-detail-page.jpg)
+PATH_RE = re.compile(r"^[0-9]{4}-[0-9]{2}/[a-z0-9-]+/[0-9]{2}(-[a-z0-9]+){2,8}\.jpg$")
 
 
 def fetch(url: str) -> bytes:
@@ -61,7 +62,7 @@ def main() -> int:
             try:
                 path = it["path"]
                 if not PATH_RE.match(path):
-                    raise ValueError("path must look like YYYY-MM/slug/NN.jpg")
+                    raise ValueError("path must look like YYYY-MM/slug/NN-english-words.jpg")
                 dest = Path(path)
                 if dest.exists():
                     raise FileExistsError("already exists, not overwritten")
