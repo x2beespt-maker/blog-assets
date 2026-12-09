@@ -1,0 +1,28 @@
+{
+  "request": "2026-12-detail-page.json",
+  "record": "recndvd1haenf1D0Z",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/detail-page/00.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 83521,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/00.jpg | 1200x750"
+    },
+    {
+      "n": 4,
+      "path": "2026-12/detail-page/04.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 116218,
+      "quality": 88,
+      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/04.jpg | 1200x675"
+    }
+  ]
+}
