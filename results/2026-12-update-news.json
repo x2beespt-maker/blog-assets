@@ -1,0 +1,61 @@
+{
+  "request": "2026-12-update-news.json",
+  "record": "rec8bwc796wWcMZVn",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/update-news/00-x2bee-update-december-cover.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/00-x2bee-update-december-cover.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 48824,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/00-x2bee-update-december-cover.jpg | 1200x750"
+    },
+    {
+      "n": 1,
+      "path": "2026-12/update-news/01-product-detail-block-editor.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/01-product-detail-block-editor.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 83987,
+      "quality": 88,
+      "line": "1 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/01-product-detail-block-editor.jpg | 1200x675"
+    },
+    {
+      "n": 2,
+      "path": "2026-12/update-news/02-display-layout-manager-store-home.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/02-display-layout-manager-store-home.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 94384,
+      "quality": 88,
+      "line": "2 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/02-display-layout-manager-store-home.jpg | 1200x675"
+    },
+    {
+      "n": 3,
+      "path": "2026-12/update-news/03-multilingual-input-popup.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/03-multilingual-input-popup.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 69072,
+      "quality": 88,
+      "line": "3 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/03-multilingual-input-popup.jpg | 1200x675"
+    },
+    {
+      "n": 4,
+      "path": "2026-12/update-news/04-search-typo-correction-ai-keywords.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/04-search-typo-correction-ai-keywords.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 84948,
+      "quality": 88,
+      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/04-search-typo-correction-ai-keywords.jpg | 1200x675"
+    }
+  ]
+}
