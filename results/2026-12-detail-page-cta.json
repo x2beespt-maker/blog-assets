@@ -1,0 +1,17 @@
+{
+  "request": "2026-12-detail-page-cta.json",
+  "record": "recndvd1haenf1D0Z",
+  "items": [
+    {
+      "n": 99,
+      "path": "2026-12/detail-page/99-cta-product-detail-page-brochure-banner.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/99-cta-product-detail-page-brochure-banner.jpg",
+      "width": 1200,
+      "height": 327,
+      "bytes": 60262,
+      "quality": 88,
+      "line": "99 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/detail-page/99-cta-product-detail-page-brochure-banner.jpg | 1200x327"
+    }
+  ]
+}
