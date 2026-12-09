@@ -1,0 +1,17 @@
+{
+  "request": "2026-12-update-news-banner-v2.json",
+  "record": "rec8bwc796wWcMZVn",
+  "items": [
+    {
+      "n": 99,
+      "path": "2026-12/update-news/99-cta-update-news-brochure-banner-tmp.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/99-cta-update-news-brochure-banner-tmp.jpg",
+      "width": 1200,
+      "height": 327,
+      "bytes": 66599,
+      "quality": 88,
+      "line": "99 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/update-news/99-cta-update-news-brochure-banner-tmp.jpg | 1200x327"
+    }
+  ]
+}
