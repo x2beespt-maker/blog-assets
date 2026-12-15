@@ -1,0 +1,61 @@
+{
+  "request": "2026-12-ai-product-registration.json",
+  "record": "rec8bwc796wWcMZVn",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/ai-product-registration/00-ai-product-registration-cover.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/00-ai-product-registration-cover.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 49204,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/00-ai-product-registration-cover.jpg | 1200x750"
+    },
+    {
+      "n": 1,
+      "path": "2026-12/ai-product-registration/01-product-registration-ai-input.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/01-product-registration-ai-input.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 68444,
+      "quality": 88,
+      "line": "1 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/01-product-registration-ai-input.jpg | 1200x675"
+    },
+    {
+      "n": 2,
+      "path": "2026-12/ai-product-registration/02-bulk-registration-ai-grouping.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/02-bulk-registration-ai-grouping.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 72946,
+      "quality": 88,
+      "line": "2 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/02-bulk-registration-ai-grouping.jpg | 1200x675"
+    },
+    {
+      "n": 3,
+      "path": "2026-12/ai-product-registration/03-ai-hub-agent-cards.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/03-ai-hub-agent-cards.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 70895,
+      "quality": 88,
+      "line": "3 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/03-ai-hub-agent-cards.jpg | 1200x675"
+    },
+    {
+      "n": 99,
+      "path": "2026-12/ai-product-registration/99-cta-feature-guide-brochure-banner.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/99-cta-feature-guide-brochure-banner.jpg",
+      "width": 1200,
+      "height": 327,
+      "bytes": 42856,
+      "quality": 88,
+      "line": "99 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/ai-product-registration/99-cta-feature-guide-brochure-banner.jpg | 1200x327"
+    }
+  ]
+}
