@@ -1,0 +1,10 @@
+{
+  "record": "rec8bwc796wWcMZVn",
+  "items": [
+    {"n": 0, "url": "https://www.figma.com/api/mcp/asset/a525be8d-1d5d-4653-a46d-2ba566e0f459.png", "path": "2026-12/ai-product-registration/00-ai-product-registration-cover.jpg"},
+    {"n": 1, "url": "https://www.figma.com/api/mcp/asset/0c16a492-6352-4306-84d2-171e55ccc3ad.png", "path": "2026-12/ai-product-registration/01-product-registration-ai-input.jpg"},
+    {"n": 2, "url": "https://www.figma.com/api/mcp/asset/a07c5cd4-109c-4ef0-94d4-d7c674d73451.png", "path": "2026-12/ai-product-registration/02-bulk-registration-ai-grouping.jpg"},
+    {"n": 3, "url": "https://www.figma.com/api/mcp/asset/28f5d4c6-42a0-4735-8216-cf5f983d2376.png", "path": "2026-12/ai-product-registration/03-ai-hub-agent-cards.jpg"},
+    {"n": 99, "url": "https://www.figma.com/api/mcp/asset/5a834f4f-5107-4a8c-96fe-514248bc08c0.png", "path": "2026-12/ai-product-registration/99-cta-feature-guide-brochure-banner.jpg"}
+  ]
+}
