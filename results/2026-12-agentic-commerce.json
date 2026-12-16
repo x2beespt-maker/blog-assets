@@ -1,0 +1,83 @@
+{
+  "request": "2026-12-agentic-commerce.json",
+  "record": "",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/agentic-commerce/00-agentic-commerce-insight-title-banner.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/00-agentic-commerce-insight-title-banner.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 92807,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/00-agentic-commerce-insight-title-banner.jpg | 1200x750"
+    },
+    {
+      "n": 1,
+      "path": "2026-12/agentic-commerce/01-customer-delegates-shopping-to-ai-agent.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/01-customer-delegates-shopping-to-ai-agent.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 132171,
+      "quality": 88,
+      "line": "1 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/01-customer-delegates-shopping-to-ai-agent.jpg | 1200x675"
+    },
+    {
+      "n": 2,
+      "path": "2026-12/agentic-commerce/02-team-reviews-agentic-commerce-readiness.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/02-team-reviews-agentic-commerce-readiness.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 135376,
+      "quality": 88,
+      "line": "2 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/02-team-reviews-agentic-commerce-readiness.jpg | 1200x675"
+    },
+    {
+      "n": 3,
+      "path": "2026-12/agentic-commerce/03-checkout-page-with-ai-selected-items.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/03-checkout-page-with-ai-selected-items.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 57655,
+      "quality": 88,
+      "line": "3 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/03-checkout-page-with-ai-selected-items.jpg | 1200x675"
+    },
+    {
+      "n": 4,
+      "path": "2026-12/agentic-commerce/04-reviewing-external-ai-order-flow.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/04-reviewing-external-ai-order-flow.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 140248,
+      "quality": 88,
+      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/04-reviewing-external-ai-order-flow.jpg | 1200x675"
+    },
+    {
+      "n": 5,
+      "path": "2026-12/agentic-commerce/05-adding-detergent-refill-in-ai-chat.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/05-adding-detergent-refill-in-ai-chat.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 63598,
+      "quality": 88,
+      "line": "5 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/05-adding-detergent-refill-in-ai-chat.jpg | 1200x675"
+    },
+    {
+      "n": 6,
+      "path": "2026-12/agentic-commerce/06-checking-order-flow-with-key-product.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/06-checking-order-flow-with-key-product.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 137251,
+      "quality": 88,
+      "line": "6 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/agentic-commerce/06-checking-order-flow-with-key-product.jpg | 1200x675"
+    }
+  ]
+}
