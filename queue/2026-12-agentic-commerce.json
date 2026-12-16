@@ -1,0 +1,12 @@
+{
+  "record": "",
+  "items": [
+    {"n": 0, "url": "https://www.figma.com/api/mcp/asset/b6a48a6f-fdce-491a-95dd-5ba4547a5932.png", "path": "2026-12/agentic-commerce/00-agentic-commerce-insight-title-banner.jpg"},
+    {"n": 1, "url": "https://www.figma.com/api/mcp/asset/aedb650b-2868-4cfe-9200-129ba9dceb57.png", "path": "2026-12/agentic-commerce/01-customer-delegates-shopping-to-ai-agent.jpg"},
+    {"n": 2, "url": "https://www.figma.com/api/mcp/asset/27ccc6b1-20aa-4429-a5ce-270e7fbc3802.png", "path": "2026-12/agentic-commerce/02-team-reviews-agentic-commerce-readiness.jpg"},
+    {"n": 3, "url": "https://www.figma.com/api/mcp/asset/1abbee2e-4337-4aa3-8e45-0000306edde2.png", "path": "2026-12/agentic-commerce/03-checkout-page-with-ai-selected-items.jpg"},
+    {"n": 4, "url": "https://www.figma.com/api/mcp/asset/bc068701-8cf5-45d0-80ec-e366e097316b.png", "path": "2026-12/agentic-commerce/04-reviewing-external-ai-order-flow.jpg"},
+    {"n": 5, "url": "https://www.figma.com/api/mcp/asset/7cede535-3f1f-4824-961d-383e4b4536fb.png", "path": "2026-12/agentic-commerce/05-adding-detergent-refill-in-ai-chat.jpg"},
+    {"n": 6, "url": "https://www.figma.com/api/mcp/asset/065a077c-25e8-4edb-a2e3-3232e4405ee6.png", "path": "2026-12/agentic-commerce/06-checking-order-flow-with-key-product.jpg"}
+  ]
+}
