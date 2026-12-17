@@ -1,0 +1,39 @@
+{
+  "request": "2026-12-upload-test-1797550127642.json",
+  "record": "recEGYJ2xZ4Y8yFLw",
+  "items": [
+    {
+      "n": 0,
+      "path": "2026-12/upload-test/00-upload-test-cover.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/00-upload-test-cover.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 102459,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/00-upload-test-cover.jpg | 1200x750"
+    },
+    {
+      "n": 1,
+      "path": "2026-12/upload-test/01-upload-test-body.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/01-upload-test-body.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 133987,
+      "quality": 88,
+      "line": "1 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/01-upload-test-body.jpg | 1200x675"
+    },
+    {
+      "n": 99,
+      "path": "2026-12/upload-test/99-upload-test-banner.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/99-upload-test-banner.jpg",
+      "width": 1200,
+      "height": 327,
+      "bytes": 51002,
+      "quality": 88,
+      "line": "99 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2026-12/upload-test/99-upload-test-banner.jpg | 1200x327"
+    }
+  ]
+}
