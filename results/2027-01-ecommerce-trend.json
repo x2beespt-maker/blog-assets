@@ -1,0 +1,72 @@
+{
+  "request": "2027-01-ecommerce-trend.json",
+  "record": "recmm0hvJ683jvgV2",
+  "items": [
+    {
+      "n": 0,
+      "path": "2027-01/2027-ecommerce-trend/00-2027-ecommerce-trend-d2c-team-meeting.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/00-2027-ecommerce-trend-d2c-team-meeting.jpg",
+      "width": 1200,
+      "height": 750,
+      "bytes": 102115,
+      "quality": 88,
+      "line": "0 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/00-2027-ecommerce-trend-d2c-team-meeting.jpg | 1200x750"
+    },
+    {
+      "n": 1,
+      "path": "2027-01/2027-ecommerce-trend/01-customer-checks-reviews-on-laptop.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/01-customer-checks-reviews-on-laptop.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 133940,
+      "quality": 88,
+      "line": "1 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/01-customer-checks-reviews-on-laptop.jpg | 1200x675"
+    },
+    {
+      "n": 2,
+      "path": "2027-01/2027-ecommerce-trend/02-md-and-marketer-review-product-samples.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/02-md-and-marketer-review-product-samples.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 122131,
+      "quality": 88,
+      "line": "2 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/02-md-and-marketer-review-product-samples.jpg | 1200x675"
+    },
+    {
+      "n": 3,
+      "path": "2027-01/2027-ecommerce-trend/03-choosing-running-gloves-in-phone-chat.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/03-choosing-running-gloves-in-phone-chat.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 92144,
+      "quality": 88,
+      "line": "3 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/03-choosing-running-gloves-in-phone-chat.jpg | 1200x675"
+    },
+    {
+      "n": 4,
+      "path": "2027-01/2027-ecommerce-trend/04-checking-five-key-products-checklist.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/04-checking-five-key-products-checklist.jpg",
+      "width": 1200,
+      "height": 675,
+      "bytes": 86201,
+      "quality": 88,
+      "line": "4 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/04-checking-five-key-products-checklist.jpg | 1200x675"
+    },
+    {
+      "n": 99,
+      "path": "2027-01/2027-ecommerce-trend/99-cta-2027-ecommerce-consult-banner.jpg",
+      "ok": true,
+      "url": "https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/99-cta-2027-ecommerce-consult-banner.jpg",
+      "width": 1200,
+      "height": 327,
+      "bytes": 50796,
+      "quality": 88,
+      "line": "99 | https://cdn.jsdelivr.net/gh/x2beespt-maker/blog-assets@main/2027-01/2027-ecommerce-trend/99-cta-2027-ecommerce-consult-banner.jpg | 1200x327"
+    }
+  ]
+}
